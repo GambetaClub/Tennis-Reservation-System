@@ -1,13 +1,27 @@
+<div align="center">
+
 # Tennis Club Reservation System
-Welcome to the Tennis Club Reservation System! This web application is designed to facilitate reservations for tennis courts, manage events, handle user management, and provide a seamless experience for both club members and administrators.
+
+A Django app where tennis club members sign up for events and staff organise the courts.
+
+[How it works](#how-it-works) · [Features](#features) · [Installation](#installation) · [Usage](#usage)
+
+</div>
+
+## How it works
+
+1. Staff create events and clinics, once or on a recurring schedule.
+2. Members register, log in and sign up for the dates they want.
+3. Staff assign courts to the participants of the next date.
 
 ## Features
-User Management: Easily create, update, and delete user accounts. Users can register, log in, and manage their profiles.
-Court Reservation: Members can reserve tennis courts for specific dates and times.
-Event Management: Organize events such as tournaments, social gatherings, or coaching sessions.
-Recurrent Events: Schedule recurring events on specific dates and times.
-Calendar View: Visualize court availability and scheduled events on an interactive calendar.
-Coach Capability: Assign coaches to events or sessions, allowing members to book coaching sessions.
+
+- **Accounts:** register, log in, edit your profile with a picture, reset your password by email.
+- **Events and clinics:** one-off or recurring dates, with capacity.
+- **Sign-up:** members see the events open to them, search them and pick dates.
+- **Courts:** participants of the next date are split between court and waiting list.
+- **Calendar:** scheduled events on a calendar view.
+
 ## Installation
 To run this application locally, make sure you have Docker installed on your system.
 
